@@ -17,7 +17,11 @@
       "Bash(aws * describe*)",
       "Bash(aws * list*)",
       "Bash(aws * get*)",
-      "Bash(aws * ls*)"
+      "Bash(aws * ls*)",
+      "PowerShell(aws * describe*)",
+      "PowerShell(aws * list*)",
+      "PowerShell(aws * get*)",
+      "PowerShell(aws * ls*)"
     ],
     "deny": [
       "Read(.env)",

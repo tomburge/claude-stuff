@@ -1,0 +1,29 @@
+# Normalize line endings: let Git decide per-file on commit, check out native.
+* text=auto
+
+# Scripts that MUST stay LF — CRLF breaks them when run on Linux/macOS.
+# (The hook .sh files in .claude/hooks/ are executed by bash.)
+*.sh    text eol=lf
+*.bash  text eol=lf
+
+# PowerShell and Windows batch are happiest with CRLF.
+*.ps1   text eol=crlf
+*.psm1  text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Explicitly text — keeps diffs clean across platforms.
+*.md    text
+*.json  text
+*.jsonc text
+*.yml   text
+*.yaml  text
+*.toml  text
+
+# Common binaries — never normalize or diff as text.
+*.png   binary
+*.jpg   binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+*.zip   binary
